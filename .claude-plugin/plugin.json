@@ -1,0 +1,11 @@
+{
+  "name": "ahorro-suscripcion",
+  "version": "0.2.0",
+  "description": "Compara lo que pagas por la suscripción de Claude con lo que te costaría tu uso real de Claude Code a precios de API",
+  "author": { "name": "Raul Galera", "url": "https://github.com/RaulGalera" },
+  "homepage": "https://github.com/RaulGalera/claude-code-savings-tracker",
+  "repository": "https://github.com/RaulGalera/claude-code-savings-tracker",
+  "license": "MIT",
+  "keywords": ["claude-code", "plugin", "cost", "subscription", "api-pricing"],
+  "types": "./types/index.d.ts"
+}

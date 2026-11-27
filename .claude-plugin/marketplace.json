@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-savings-tracker",
+  "description": "Claude Code plugin that measures whether your Claude subscription pays off against API pricing.",
+  "owner": { "name": "Raul Galera", "url": "https://github.com/RaulGalera" },
+  "plugins": [
+    {
+      "name": "ahorro-suscripcion",
+      "source": "./",
+      "description": "Compares what you pay for your Claude subscription with what your real Claude Code usage would cost at API prices."
+    }
+  ]
+}
